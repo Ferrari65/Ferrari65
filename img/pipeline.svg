@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 230" width="1280" height="230" role="img" aria-labelledby="t">
+<title id="t">Do voo do drone à automação: voo, processamento, análise e automação.</title>
+<style>
+.name{font-family:Georgia,'Times New Roman',serif;font-weight:700}
+.sans{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+</style>
+<rect width="1280" height="230" rx="14" fill="#E7EFE2"/>
+<path d="M72,58 H1032" stroke="#14352B" stroke-width="3" stroke-dasharray="3 9" stroke-linecap="round"/>
+<circle cx="72" cy="58" r="11" fill="#E7EFE2" stroke="#14352B" stroke-width="3"/><circle cx="72" cy="58" r="4" fill="#B5533C"/>
+<circle cx="392" cy="58" r="11" fill="#E7EFE2" stroke="#14352B" stroke-width="3"/><circle cx="392" cy="58" r="4" fill="#B5533C"/>
+<circle cx="712" cy="58" r="11" fill="#E7EFE2" stroke="#14352B" stroke-width="3"/><circle cx="712" cy="58" r="4" fill="#B5533C"/>
+<circle cx="1032" cy="58" r="11" fill="#E7EFE2" stroke="#14352B" stroke-width="3"/><circle cx="1032" cy="58" r="4" fill="#B5533C"/>
+<text x="61" y="110" class="name" font-size="25" fill="#14352B">Voo</text><text x="61" y="142" class="sans" font-size="16" fill="#2F4A3D"><tspan x="61" dy="0">Planejo missões de drone e coleto</tspan><tspan x="61" dy="21">as imagens georreferenciadas.</tspan></text>
+<text x="381" y="110" class="name" font-size="25" fill="#14352B">Processamento</text><text x="381" y="142" class="sans" font-size="16" fill="#2F4A3D"><tspan x="381" dy="0">Gero ortomosaicos e camadas</tspan><tspan x="381" dy="21">prontas para o mapa.</tspan></text>
+<text x="701" y="110" class="name" font-size="25" fill="#14352B">Análise</text><text x="701" y="142" class="sans" font-size="16" fill="#2F4A3D"><tspan x="701" dy="0">Leio falhas, paralelismo e linhas</tspan><tspan x="701" dy="21">de plantio no ArcGIS Pro.</tspan></text>
+<text x="1021" y="110" class="name" font-size="25" fill="#14352B">Automação</text><text x="1021" y="142" class="sans" font-size="16" fill="#2F4A3D"><tspan x="1021" dy="0">Escrevo scripts em Python que</tspan><tspan x="1021" dy="21">repetem o trabalho pesado.</tspan></text>
+</svg>
