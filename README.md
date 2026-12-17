@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./img/hero.jpg" alt="Yasmin Ferrari, geoprocessamento aplicado à agricultura e Full Stack Developer. Mapa de NDVI com falhas de plantio em canavial, sobre ortomosaico de drone." width="100%" />
+<img src="./img/hero.svg" alt="Yasmin Ferrari, geoprocessamento aplicado à agricultura e Full Stack Developer. Mapa de NDVI com falhas de plantio em canavial, sobre ortomosaico de drone." width="100%" />
 
 </div>
 
@@ -15,6 +15,10 @@ Cursando **Análise e Desenvolvimento de Sistemas na Uninter**, com certificaç�
 <img src="./img/h-atuacao.svg" alt="Atuação" width="100%" />
 <br/>
 <img src="./img/atuacao.svg" alt="Hoje: mapeamento com drones, ortomosaicos, análise de linhas de plantio e falhas, ferramentas Python no ArcGIS Pro e automação de relatórios. Sempre: aplicações web e APIs, arquiteturas cloud-native, automação orientada a dados e sistemas de GIS e geolocalização." width="100%" />
+
+<br/>
+
+<img src="./img/voo-1.svg" alt="Drone sobrevoando talhões de cana e gerando o mapa de NDVI" width="100%" />
 
 <br/>
 
@@ -80,6 +84,10 @@ Cursando **Análise e Desenvolvimento de Sistemas na Uninter**, com certificaç�
     <img alt="Gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/Ferrari65/Ferrari65/output/pacman-contribution-graph.svg" />
   </picture>
 </div>
+
+<br/>
+
+<img src="./img/voo-2.svg" alt="Drone sobrevoando talhões de cana e gerando o mapa de NDVI" width="100%" />
 
 <br/>
 
