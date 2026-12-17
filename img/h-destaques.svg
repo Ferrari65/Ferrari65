@@ -1,8 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 64" width="1280" height="64" role="img" aria-label="Marcos">
-<rect width="1280" height="64" rx="14" fill="#0A0F12"/>
-<rect x="10" y="10" width="44" height="44" rx="10" fill="#FFCB05"/>
-<g transform="translate(32,32)"><path d="M0,-12 L3.5,-3.5 L12,-3 L5.5,3 L7.5,12 L0,7 L-7.5,12 L-5.5,3 L-12,-3 L-3.5,-3.5Z" fill="#0A0F12"/></g>
-<text x="72" y="38" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">Marcos</text>
-<text x="1256" y="37" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#8A9AA0">prêmios, contribuições e certificações</text>
-<line x1="0" y1="63" x2="1280" y2="63" stroke="#FFCB05" stroke-width="2" opacity=".0"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 56" width="1280" height="56" role="img" aria-label="Marcos">
+<rect width="1280" height="56" rx="4" fill="#0A0F12"/><rect width="6" height="56" fill="#FFCB05"/>
+<text x="32" y="36" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">Marcos</text>
+<text x="1252" y="34" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#8A9AA0">prêmios, contribuições e certificações</text></svg>
