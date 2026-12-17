@@ -1,145 +1,102 @@
 <div align="center">
 
-<img src="./img/banner.svg" alt="Yasmin Ferrari - Geoprocessamento, Full Stack e Automação" width="100%" />
-
-<p align="center">
-  <b>Full Stack Developer</b> • <b>Cloud</b> • <b>Automation</b> • <b>GIS</b>
-</p>
-
-<img
-  src="https://readme-typing-svg.herokuapp.com?font=Ubuntu&size=24&pause=1100&color=2A9D8F&center=true&vCenter=true&width=680&lines=Full+Stack+Developer;Cloud+%26+Automation;Geospatial+Analysis+with+Drone+Imagery;Building+scalable+solutions"
-  alt="Typing SVG"
-/>
+<img src="./img/hero.svg" alt="Yasmin Ferrari: geoprocessamento e Full Stack Developer. Imagens de drone, análise geoespacial e sistemas que automatizam o campo." width="100%" />
 
 </div>
 
-<img src="./img/divider.svg" width="100%" alt="" />
+<br/>
 
-## 👋 About Me
+Trabalho com **geoprocessamento aplicado à agricultura**: mapeamento com drones, ortomosaicos e análise geoespacial, do voo ao relatório. E sou **Full Stack Developer**: o que se repete no campo eu transformo em sistema, API ou script.
 
-**Full Stack Developer** with a strong focus on modern architectures, cloud solutions, and automation.
-Certified in multiple areas of software development, cloud computing, cybersecurity, and agile practices.
+Cursando **Análise e Desenvolvimento de Sistemas na Uninter**, com certificações em desenvolvimento de software, computação em nuvem, cibersegurança e práticas ágeis.
 
-I also work with **georeferenced drone imagery**: from mapping and processing to geospatial analysis, turning field data into decisions.
+<br/>
 
-🎓 **Systems Analysis and Development — Uninter (in progress)**
-⚡ Always learning, always refining solutions.
+<img src="./img/h-atuacao.svg" alt="Atuação" width="100%" />
+<br/>
+<img src="./img/atuacao.svg" alt="Hoje: mapeamento com drones, ortomosaicos, análise de linhas de plantio e falhas, ferramentas Python no ArcGIS Pro e automação de relatórios. Sempre: aplicações web e APIs, arquiteturas cloud-native, automação orientada a dados e sistemas de GIS e geolocalização." width="100%" />
 
-<img src="./img/divider.svg" width="100%" alt="" />
+<br/>
 
-## ✨ What I Work With
+<img src="./img/h-destaques.svg" alt="Marcos" width="100%" />
+<br/>
+<img src="./img/marcos.svg" alt="2º lugar no Grand Prix SENAI de Inovação 2024, com o EITRIZ!, assistente virtual industrial com IA. Mais de 234 contribuições e mais de 25 certificações." width="100%" />
+
+<br/>
+
+<img src="./img/h-stack.svg" alt="Stack" width="100%" />
+
+<br/>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Web applications &amp; APIs</h3>
-      Interfaces and services built to solve a real problem.
-    </td>
-    <td width="50%" valign="top">
-      <h3>☁️ Cloud-native architectures</h3>
-      Scalable, containerized and ready to grow.
+    <td width="170"><b>Geo e dados</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/ArcGIS-111A1F?style=for-the-badge&logo=arcgis&logoColor=FFCB05" alt="ArcGIS" />
+      <img src="https://img.shields.io/badge/Python-111A1F?style=for-the-badge&logo=python&logoColor=FFCB05" alt="Python" />
+      <img src="https://img.shields.io/badge/Power_BI-111A1F?style=for-the-badge&logo=powerbi&logoColor=FFCB05" alt="Power BI" />
+      <img src="https://img.shields.io/badge/Grafana-111A1F?style=for-the-badge&logo=grafana&logoColor=FFCB05" alt="Grafana" />
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 Automation &amp; data-driven solutions</h3>
-      Python scripts that replace repetitive work.
+    <td><b>Front-end</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/HTML5-111A1F?style=for-the-badge&logo=html5&logoColor=FFCB05" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-111A1F?style=for-the-badge&logo=css3&logoColor=FFCB05" alt="CSS3" />
+      <img src="https://img.shields.io/badge/JavaScript-111A1F?style=for-the-badge&logo=javascript&logoColor=FFCB05" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/TypeScript-111A1F?style=for-the-badge&logo=typescript&logoColor=FFCB05" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-111A1F?style=for-the-badge&logo=react&logoColor=FFCB05" alt="React" />
     </td>
-    <td width="50%" valign="top">
-      <h3>🗺️ GIS &amp; geolocation systems</h3>
-      Drone mapping, ArcGIS Pro and spatial analysis.
+  </tr>
+  <tr>
+    <td><b>Back-end e APIs</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Node.js-111A1F?style=for-the-badge&logo=nodedotjs&logoColor=FFCB05" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Next.js-111A1F?style=for-the-badge&logo=nextdotjs&logoColor=FFCB05" alt="Next.js" />
+      <img src="https://img.shields.io/badge/Kotlin-111A1F?style=for-the-badge&logo=kotlin&logoColor=FFCB05" alt="Kotlin" />
+    </td>
+  </tr>
+  <tr>
+    <td><b>Cloud e DevOps</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/AWS-111A1F?style=for-the-badge&logo=amazonaws&logoColor=FFCB05" alt="AWS" />
+      <img src="https://img.shields.io/badge/Docker-111A1F?style=for-the-badge&logo=docker&logoColor=FFCB05" alt="Docker" />
+      <img src="https://img.shields.io/badge/Linux-111A1F?style=for-the-badge&logo=linux&logoColor=FFCB05" alt="Linux" />
     </td>
   </tr>
 </table>
 
-<img src="./img/divider.svg" width="100%" alt="" />
+<br/>
 
-## 🏆 Highlights
+<img src="./img/h-stats.svg" alt="Linguagens e atividade" width="100%" />
+<br/>
+<img src="./img/stats.svg" alt="Linguagens mais usadas e números do GitHub" width="100%" />
 
-> ### 🥈 2nd Place — Grand Prix SENAI Innovation 2024
-> **Industry 4.0** • AI-powered industrial virtual assistant (**EITRIZ!**)
->
-> - ✔ Production dashboards
-> - ✔ AI-guided training
-> - ✔ Natural language queries
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/234%2B%20Contributions-0A0A0A?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/25%2B%20Certifications-FFCB05?style=for-the-badge&logo=academia&logoColor=1f1f1f" />
-
-</div>
-
-<img src="./img/divider.svg" width="100%" alt="" />
-
-## 🧩 Tech Stack
-
-<details open>
-  <summary><b>🎨 Frontend</b></summary>
-  <br/>
-  <p>
-    <img src="https://img.shields.io/badge/HTML5-DD4B25?style=for-the-badge&logo=html5&logoColor=white"/>
-    <img src="https://img.shields.io/badge/CSS3-254BDD?style=for-the-badge&logo=css3&logoColor=white"/>
-    <img src="https://img.shields.io/badge/JavaScript-FFD600?style=for-the-badge&logo=javascript&logoColor=black"/>
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
-    <img src="https://img.shields.io/badge/React-00D8FF?style=for-the-badge&logo=react&logoColor=black"/>
-  </p>
-</details>
-
-<details open>
-  <summary><b>⚙️ Backend & APIs</b></summary>
-  <br/>
-  <p>
-    <img src="https://img.shields.io/badge/Node.js-3C873A?style=for-the-badge&logo=node.js&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Kotlin-9966CC?style=for-the-badge&logo=kotlin&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  </p>
-</details>
-
-<details open>
-  <summary><b>☁️ Cloud & DevOps</b></summary>
-  <br/>
-  <p>
-    <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Docker-0db7ed?style=for-the-badge&logo=docker&logoColor=white"/>
-    <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-  </p>
-</details>
-
-<details open>
-  <summary><b>📊 Data • Analytics • GIS</b></summary>
-  <br/>
-  <p>
-    <img src="https://img.shields.io/badge/PowerBI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-    <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-    <img src="https://img.shields.io/badge/ArcGIS-087B84?style=for-the-badge&logo=arcgis&logoColor=white"/>
-  </p>
-</details>
-
-<img src="./img/divider.svg" width="100%" alt="" />
+<br/>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ferrari65/Ferrari65/output/pacman-contribution-graph-dark.svg" />
-    <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/Ferrari65/Ferrari65/output/pacman-contribution-graph.svg" />
+    <img alt="Gráfico de contribuições do GitHub" src="https://raw.githubusercontent.com/Ferrari65/Ferrari65/output/pacman-contribution-graph.svg" />
   </picture>
 </div>
 
-<img src="./img/divider.svg" width="100%" alt="" />
+<br/>
 
-## 📫 Contact
+<img src="./img/h-contato.svg" alt="Contato" width="100%" />
+
+<br/>
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/yasmin-pereira-ferrari-42ba22317/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-FFCB05?style=for-the-badge&logo=linkedin&logoColor=0A0F12" alt="LinkedIn" />
 </a>
 <a href="https://yasmin-ferrari.dev">
-  <img src="https://img.shields.io/badge/Portfolio-0A0A0A?style=for-the-badge&logo=About.me&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Portfolio-FFCB05?style=for-the-badge&logo=about.me&logoColor=0A0F12" alt="Portfolio" />
 </a>
 <a href="mailto:yasmin.ferrari365@email.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-FFCB05?style=for-the-badge&logo=gmail&logoColor=0A0F12" alt="Email" />
 </a>
 
 </div>

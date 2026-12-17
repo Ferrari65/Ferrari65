@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 64" width="1280" height="64" role="img" aria-label="Atuação">
+<rect width="1280" height="64" rx="14" fill="#0A0F12"/>
+<rect x="10" y="10" width="44" height="44" rx="10" fill="#FFCB05"/>
+<g transform="translate(32,32)"><path d="M0,-11 L13,-4 L0,3 L-13,-4Z" fill="#0A0F12"/><path d="M-13,1 L0,8 L13,1" fill="none" stroke="#0A0F12" stroke-width="2.6"/><path d="M-13,6 L0,13 L13,6" fill="none" stroke="#0A0F12" stroke-width="2.6"/></g>
+<text x="72" y="38" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="24" font-weight="800" fill="#fff">Atuação</text>
+<text x="1256" y="37" text-anchor="end" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="15" fill="#8A9AA0">o que faço hoje e o que sempre fiz</text>
+<line x1="0" y1="63" x2="1280" y2="63" stroke="#FFCB05" stroke-width="2" opacity=".0"/>
+</svg>

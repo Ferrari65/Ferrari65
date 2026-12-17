@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 250" width="1280" height="250" role="img" aria-labelledby="t d">
+<title id="t">2º lugar no Grand Prix SENAI de Inovação 2024</title>
+<desc id="d">Indústria 4.0, assistente virtual industrial com IA (EITRIZ!): dashboards de produção, treinamento guiado por IA e consultas em linguagem natural. Mais de 234 contribuições e mais de 25 certificações.</desc>
+<g font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif">
+<rect width="1280" height="250" rx="18" fill="#111A1F" stroke="#26363D"/>
+<circle cx="120" cy="125" r="62" fill="#FFCB05"/><circle cx="120" cy="125" r="52" fill="none" stroke="#0A0F12" stroke-width="3"/>
+<text x="120" y="140" text-anchor="middle" font-size="46" font-weight="800" fill="#0A0F12">2º</text>
+<text x="210" y="82" font-size="30" font-weight="800" fill="#fff">Grand Prix SENAI de Inovação 2024</text>
+<text x="210" y="116" font-size="19" fill="#C7D3D6">Indústria 4.0, assistente virtual industrial com IA</text>
+<text x="210" y="156" font-size="26" font-weight="800" fill="#FFCB05">EITRIZ!</text>
+<rect x="210" y="176" width="206" height="32" rx="16" fill="#2A9D8F"/><text x="313" y="197" text-anchor="middle" font-size="15" font-weight="700" fill="#0A0F12">Dashboards de produção</text><rect x="428" y="176" width="230" height="32" rx="16" fill="#2A9D8F"/><text x="543" y="197" text-anchor="middle" font-size="15" font-weight="700" fill="#0A0F12">Treinamento guiado por IA</text><rect x="670" y="176" width="270" height="32" rx="16" fill="#2A9D8F"/><text x="805" y="197" text-anchor="middle" font-size="15" font-weight="700" fill="#0A0F12">Consultas em linguagem natural</text>
+<line x1="962" y1="40" x2="962" y2="210" stroke="#26363D"/>
+<text x="996" y="108" font-size="56" font-weight="800" fill="#fff">234+</text><text x="998" y="138" font-size="17" fill="#C7D3D6">contribuições</text>
+<text x="1146" y="108" font-size="56" font-weight="800" fill="#FFCB05">25+</text><text x="1148" y="138" font-size="17" fill="#C7D3D6">certificações</text>
+</g></svg>
