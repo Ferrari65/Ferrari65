@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./img/hero.svg" alt="Yasmin Ferrari: geoprocessamento e Full Stack Developer. Imagens de drone, análise geoespacial e sistemas que automatizam o campo." width="100%" />
+<img src="./img/hero.jpg" alt="Yasmin Ferrari, geoprocessamento aplicado à agricultura e Full Stack Developer. Mapa de NDVI com falhas de plantio em canavial, sobre ortomosaico de drone." width="100%" />
 
 </div>
 
