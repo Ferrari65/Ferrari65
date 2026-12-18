@@ -6,7 +6,7 @@
 
 <br/>
 
-Trabalho com geoprocessamento no agro. Uso SQL para cruzar ordens de serviço com dados de talhões e Python para automatizar mapas e relatórios. Também criei o Urbóptica, um projeto que usa dados públicos para comparar endereços em São Paulo. Curso Análise e Desenvolvimento de Sistemas na Uninter.
+Comecei no desenvolvimento de sistemas e hoje trabalho com geoprocessamento.
 
 Tenho certificações em desenvolvimento de software, computação em nuvem, cibersegurança e práticas ágeis.
 
