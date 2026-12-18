@@ -6,9 +6,9 @@
 
 <br/>
 
-Trabalho com **geoprocessamento aplicado à agricultura**: mapeamento com drones, ortomosaicos e análise geoespacial, do voo ao relatório. E sou **Full Stack Developer**: o que se repete no campo eu transformo em sistema, API ou script.
+Trabalho com geoprocessamento no agro. Uso SQL para cruzar ordens de serviço com dados de talhões e Python para automatizar mapas e relatórios. Também criei o Urbóptica, um projeto que usa dados públicos para comparar endereços em São Paulo. Curso Análise e Desenvolvimento de Sistemas na Uninter.
 
-Cursando **Análise e Desenvolvimento de Sistemas na Uninter**, com certificações em desenvolvimento de software, computação em nuvem, cibersegurança e práticas ágeis.
+Tenho certificações em desenvolvimento de software, computação em nuvem, cibersegurança e práticas ágeis.
 
 <br/>
 
@@ -40,6 +40,11 @@ Cursando **Análise e Desenvolvimento de Sistemas na Uninter**, com certificaç�
       <img src="https://img.shields.io/badge/Python-111A1F?style=for-the-badge&logo=python&logoColor=FFCB05" alt="Python" />
       <img src="https://img.shields.io/badge/Power_BI-111A1F?style=for-the-badge&logo=powerbi&logoColor=FFCB05" alt="Power BI" />
       <img src="https://img.shields.io/badge/Grafana-111A1F?style=for-the-badge&logo=grafana&logoColor=FFCB05" alt="Grafana" />
+      <img src="https://img.shields.io/badge/SQL-111A1F?style=for-the-badge" alt="SQL" />
+      <img src="https://img.shields.io/badge/QGIS-111A1F?style=for-the-badge&logo=qgis&logoColor=FFCB05" alt="QGIS" />
+      <img src="https://img.shields.io/badge/R-111A1F?style=for-the-badge&logo=r&logoColor=FFCB05" alt="R" />
+      <img src="https://img.shields.io/badge/Excel-111A1F?style=for-the-badge" alt="Excel" />
+      <img src="https://img.shields.io/badge/Power%20Query-111A1F?style=for-the-badge" alt="Power Query" />
     </td>
   </tr>
   <tr>
@@ -50,6 +55,7 @@ Cursando **Análise e Desenvolvimento de Sistemas na Uninter**, com certificaç�
       <img src="https://img.shields.io/badge/JavaScript-111A1F?style=for-the-badge&logo=javascript&logoColor=FFCB05" alt="JavaScript" />
       <img src="https://img.shields.io/badge/TypeScript-111A1F?style=for-the-badge&logo=typescript&logoColor=FFCB05" alt="TypeScript" />
       <img src="https://img.shields.io/badge/React-111A1F?style=for-the-badge&logo=react&logoColor=FFCB05" alt="React" />
+      <img src="https://img.shields.io/badge/MapLibre-111A1F?style=for-the-badge&logo=maplibre&logoColor=FFCB05" alt="MapLibre" />
     </td>
   </tr>
   <tr>
@@ -58,14 +64,18 @@ Cursando **Análise e Desenvolvimento de Sistemas na Uninter**, com certificaç�
       <img src="https://img.shields.io/badge/Node.js-111A1F?style=for-the-badge&logo=nodedotjs&logoColor=FFCB05" alt="Node.js" />
       <img src="https://img.shields.io/badge/Next.js-111A1F?style=for-the-badge&logo=nextdotjs&logoColor=FFCB05" alt="Next.js" />
       <img src="https://img.shields.io/badge/Kotlin-111A1F?style=for-the-badge&logo=kotlin&logoColor=FFCB05" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Java-111A1F?style=for-the-badge" alt="Java" />
+      <img src="https://img.shields.io/badge/Spring%20Boot-111A1F?style=for-the-badge&logo=springboot&logoColor=FFCB05" alt="Spring Boot" />
+      <img src="https://img.shields.io/badge/PostgreSQL-111A1F?style=for-the-badge&logo=postgresql&logoColor=FFCB05" alt="PostgreSQL" />
     </td>
   </tr>
   <tr>
     <td><b>Cloud e DevOps</b></td>
     <td>
-      <img src="https://img.shields.io/badge/AWS-111A1F?style=for-the-badge&logo=amazonaws&logoColor=FFCB05" alt="AWS" />
+      <img src="https://img.shields.io/badge/AWS%20(estudos)-111A1F?style=for-the-badge&logo=amazonaws&logoColor=FFCB05" alt="AWS (estudos)" />
       <img src="https://img.shields.io/badge/Docker-111A1F?style=for-the-badge&logo=docker&logoColor=FFCB05" alt="Docker" />
       <img src="https://img.shields.io/badge/Linux-111A1F?style=for-the-badge&logo=linux&logoColor=FFCB05" alt="Linux" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-111A1F?style=for-the-badge&logo=githubactions&logoColor=FFCB05" alt="GitHub Actions" />
     </td>
   </tr>
 </table>
